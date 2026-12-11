@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 import {FormEvent,useState} from 'react';
 import {BadgeCheck,BarChart3,FilePlus2} from 'lucide-react';
 import {useDemo} from '../ui';

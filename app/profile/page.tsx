@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 import {useEffect,useState} from 'react';
 import {Check,MonitorSmartphone,Download} from 'lucide-react';
 import {useDemo} from '../ui';

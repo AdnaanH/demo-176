@@ -1,6 +1,6 @@
-﻿# Mwangaza — comedy, on your terms
+# Churchill TV — comedy, on your terms
 
-**A client presentation prototype for a comedian and their production team.** Mwangaza brings a comedy catalogue, paid viewing, live shows and event tickets into one mobile-friendly, installable web experience. The name, show titles, images, dates, prices, statistics and characters are fictional placeholders; replace them with the client's approved brand and licensed material.
+**A client presentation prototype for a comedian and their production team.** Churchill TV brings a comedy catalogue, paid viewing, live shows and event tickets into one mobile-friendly, installable web experience. Churchill TV is the proposed name for this staged demo; the visual identity is temporary and awaits the owner's input. Show titles, images, dates, prices, statistics and characters are fictional placeholders and must be replaced with approved, licensed material.
 
 > **Presentation status:** This is a simulated demo, not a public payment or streaming service. It can be hosted for a stakeholder preview, but must not accept real money or be marketed as a secure production service in its current state. No M-Pesa request or real ticket is issued.
 

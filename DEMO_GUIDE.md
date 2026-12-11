@@ -1,4 +1,4 @@
-﻿# Presenter checklist
+# Presenter checklist
 
 1. Open `/demo`, reset data, then optionally choose **Load sample data** to populate the library and studio review queue. All sample data is fictional.
 2. Open **The Headliner: Nairobi**, play the sample trailer, add it to the watchlist and simulate a successful payment. No real payment is made.

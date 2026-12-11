@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 import Link from 'next/link';
 import {BookOpen,Clock3,Heart,Receipt,Ticket,Trash2} from 'lucide-react';
 import {Card,useDemo} from '../ui';

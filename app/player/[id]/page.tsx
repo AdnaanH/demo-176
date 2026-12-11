@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 import {useEffect,useRef,useState} from 'react';
 import {ArrowLeft} from 'lucide-react';
 import Link from 'next/link';

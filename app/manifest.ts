@@ -1,2 +1,2 @@
-﻿import type { MetadataRoute } from 'next';
-export default function manifest(): MetadataRoute.Manifest { return {name:'Mwangaza',short_name:'Mwangaza',description:'Stories, events and live shows from the Mwangaza team.',start_url:'/',scope:'/',display:'standalone',background_color:'#090b10',theme_color:'#090b10',icons:[{src:'/icons/icon-192.png',sizes:'192x192',type:'image/png'},{src:'/icons/icon-512.png',sizes:'512x512',type:'image/png'}]}; }
+import type { MetadataRoute } from 'next';
+export default function manifest(): MetadataRoute.Manifest { return {name:'Churchill TV',short_name:'Churchill TV',description:'Stories, events and live shows from the Churchill TV team.',start_url:'/',scope:'/',display:'standalone',background_color:'#090b10',theme_color:'#090b10',icons:[{src:'/icons/icon-192.png',sizes:'192x192',type:'image/png'},{src:'/icons/icon-512.png',sizes:'512x512',type:'image/png'}]}; }
