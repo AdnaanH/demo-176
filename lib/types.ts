@@ -1,0 +1,4 @@
+export type ContentType='movie'|'short film'|'series'|'comedy'|'documentary'|'exclusive'; export type Role='viewer'|'creator'|'admin';
+export type Content={id:string;title:string;type:ContentType;genre:string;language:string;year:number;duration:string;price:number;rating:string;description:string;image:string;backdrop:string;featured?:boolean;free?:boolean;episodes?:number;creator:string};
+export type DemoState={role:Role;userName:string;watchlist:string[];purchased:string[];progress:Record<string,number>;transactions:{id:string;title:string;amount:number;status:string;date:string}[];creatorSubmissions:{title:string;status:string;price:number}[];tickets:EventTicket[]};
+export type EventTicket={id:string;eventId:string;tier:string;quantity:number;total:number;phone:string;purchasedAt:string};

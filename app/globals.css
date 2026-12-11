@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+@tailwind base; @tailwind components; @tailwind utilities;
+:root { --ink:#090B10; --panel:#11141C; --elevated:#1A1E28; --gold:#F5B942; --muted:#9CA3AF; }
+* { box-sizing:border-box } html { background:var(--ink) } body { margin:0; background:var(--ink); color:#F8FAFC; font-family:'DM Sans',sans-serif; } h1,h2,h3,h4 { font-family:'Space Grotesk',sans-serif; } button,input,select { font:inherit } button { cursor:pointer } ::selection { background:#F5B942; color:#090B10; }
+.scrollbar-hide::-webkit-scrollbar{display:none}.scrollbar-hide{scrollbar-width:none}.hero-vignette{background:linear-gradient(90deg,#090b10 0%,rgba(9,11,16,.94) 27%,rgba(9,11,16,.35) 62%,rgba(9,11,16,.9) 100%),linear-gradient(0deg,#090b10 0%,transparent 35%)}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* Mobile and keyboard usability */
+html { -webkit-text-size-adjust:100%; }
+body { overflow-x:hidden; }
+a,button,input,select { touch-action:manipulation; }
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible { outline:2px solid #f5b942; outline-offset:3px; }
+input,select { min-width:0; }
+@media (max-width:639px) { h1 { overflow-wrap:anywhere; } }
+.live-card { scroll-snap-align:start; }
+@media (max-width:639px) { .live-card { scroll-margin-top:190px; } }
+
+/* Shared application styles. */

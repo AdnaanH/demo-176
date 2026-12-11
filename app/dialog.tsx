@@ -1,0 +1,11 @@
+﻿'use client';
+import {useEffect,useRef} from 'react';
+import {X} from 'lucide-react';
+
+export function Dialog({title,onClose,children}:{title:string;onClose:()=>void;children:React.ReactNode}){
+ const panel=useRef<HTMLDivElement>(null);const closeRef=useRef(onClose);closeRef.current=onClose;
+ useEffect(()=>{const previous=document.activeElement as HTMLElement|null;const oldOverflow=document.body.style.overflow;document.body.style.overflow='hidden';panel.current?.focus();
+  const onKey=(event:KeyboardEvent)=>{if(event.key==='Escape'){event.preventDefault();closeRef.current();return}if(event.key!=='Tab'||!panel.current)return;const items=Array.from(panel.current.querySelectorAll<HTMLElement>('a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])'));if(!items.length){event.preventDefault();return}const first=items[0],last=items[items.length-1];if(event.shiftKey&&(document.activeElement===first||document.activeElement===panel.current)){event.preventDefault();last.focus()}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus()}};
+  document.addEventListener('keydown',onKey);return()=>{document.removeEventListener('keydown',onKey);document.body.style.overflow=oldOverflow;previous?.focus()};},[]);
+ return <div className="fixed inset-0 z-50 flex items-end justify-center bg-black/80 sm:items-center sm:p-5" onMouseDown={e=>{if(e.target===e.currentTarget)onClose()}}><div ref={panel} role="dialog" aria-modal="true" aria-labelledby="dialog-title" tabIndex={-1} className="max-h-[min(92dvh,760px)] w-full max-w-lg overflow-y-auto rounded-t-2xl border border-white/10 bg-[#151923] p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-2xl outline-none sm:rounded-2xl sm:p-7"><div className="flex items-start justify-between gap-4"><div className="min-w-0"><p className="text-xs font-bold uppercase tracking-widest text-gold">Simulated checkout</p><h2 id="dialog-title" className="mt-2 break-words text-xl font-bold sm:text-2xl">{title}</h2></div><button onClick={onClose} aria-label="Close checkout" className="-mr-2 -mt-2 grid h-11 w-11 shrink-0 place-items-center rounded-full text-slate-400 hover:bg-white/10 hover:text-white"><X size={20}/></button></div>{children}</div></div>
+}
